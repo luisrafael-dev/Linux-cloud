@@ -1,2 +1,2 @@
 # Linux-cloud
-Mis primeros scripts de Linux para Google Cloud
+Automatización en Linux para Cloud: scripts de respaldo, reportes automáticos y gestión de permisos.
